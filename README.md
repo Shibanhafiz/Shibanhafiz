@@ -103,7 +103,7 @@ A community-focused platform designed to make cybersecurity knowledge and securi
 </p>
 
 
-🔗 Connect With Me
+### 🔗 Connect With Me
 
 <p align="center">
   <a href="https://github.com/Shibanhafiz">
@@ -118,6 +118,13 @@ A community-focused platform designed to make cybersecurity knowledge and securi
   <a href="https://shibanhafiz-portfolio.vercel.app/">
     <img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
+
+  ## 👀 Profile Views
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Shibanhafiz&label=PROFILE+VIEWS&color=E4408D&style=for-the-badge" alt="Profile Views" />
+</p>
+  
 <h2 align="center">🐍 My GitHub Contributions</h2>
 
 <p align="center">
