@@ -61,6 +61,32 @@ A community-focused platform designed to make cybersecurity knowledge and securi
   </a>
 </p>
 
+---
+
+### 💼 WorkDesk
+**Full-Stack Task & Project Management Platform**
+
+A productivity platform designed to help individuals and teams organize tasks, manage projects, and collaborate through structured workspaces.
+
+- Personal and team workspaces
+- Role-based access (Admin, Manager, Member)
+- Task and project management
+- Team invitations and collaboration
+- Structured workspace management
+
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+<p>
+  <a href="https://github.com/Shibanhafiz/WorkDesk.git">
+    <img src="https://img.shields.io/badge/Explore%20Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
 
 ##  GitHub Stats
 
