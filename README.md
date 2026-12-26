@@ -6,7 +6,7 @@
 -  Interested in Artificial Intelligence, Machine Learning, Full-Stack Development and Cybersecurity.
 -  Passionate about building practical software solutions and exploring new technologies.
 -  Learning through hands-on projects, experimentation and continuous improvement.
--  Focused on strengthening my development skills and preparing for software engineering opportunities.
+-  Focused on strengthening my development skills and preparing for software engineering opportunities
 
 
 ##  Featured Projects
